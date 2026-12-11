@@ -18,8 +18,8 @@ Sou designer gráfico de profissão e comecei a explorar código na base da curi
 | :--- | :--- | :--- | :--- |
 | **[Font Creator Studio](https://github.com/Ramonzitooo/font-creator-studio)** | Estúdio Tipográfico Web (`TypeScript` puro) | Criação de fontes autorais no navegador: esqueleto paramétrico, editor Bézier, derivação de 3–5 sementes (104 glifos + 24 acentos PT-BR), 5 peles, kerning e exportação `.TTF`/`.OTF`/`.WOFF` | 🌐 [Abrir Online](https://ramonzitooo.github.io/font-creator-studio/) |
 | **[Suíte Scripts Illustrator](https://github.com/Ramonzitooo/illustrator-scripts-suite)** | 8 Scripts ExtendScript (`ES3` · `CS6 → CC 2026`) | 8 ferramentas nativas para Adobe Illustrator com Live Preview, preservação de Pantone (`SpotColor`), CMYK `K:100` e Undo atômico (`Ctrl+Z`) | 📦 [Baixar Suíte (.zip)](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest/download/illustrator-scripts-suite-gold.zip) · 📂 [Releases](https://github.com/Ramonzitooo/illustrator-scripts-suite/releases/latest) |
-| **[QR PRO](https://github.com/Ramonzitooo/GERADOR-DE-QR-CODE)** | Web App & PWA Offline (`HTML5` + `React 19`) | Gerador ISO/IEC 18004 (14 protocolos incl. PIX CRC16, vCard, Wi-Fi), Kits 1-clique, Studio de Cartões 90×50mm @ 300 DPI, Scanner Óptico e Lote via Web Worker | 🌐 [Abrir Online](https://ramonzitooo.github.io/GERADOR-DE-QR-CODE/) · ⬇️ [Studio Standalone](https://github.com/Ramonzitooo/GERADOR-DE-QR-CODE/releases/latest/download/qr-pro-studio-standalone.html) · 📂 [Releases](https://github.com/Ramonzitooo/GERADOR-DE-QR-CODE/releases/latest) |
-| **[FinTrack](https://github.com/Ramonzitooo/fintrack)** | App Financeiro (`React 19` + `TypeScript`) | Controle financeiro pessoal Zero-Knowledge: orçamento 50/30/20, Diária Segura, Bancos (% CDI composto), Caixinhas & FIRE, Contracheque CLT (INSS/IRRF + Horas de Vida), Cartões e Dívidas | 🌐 [Abrir Online](https://ramonzitooo.github.io/fintrack/) · ⬇️ [App Standalone (.html)](https://github.com/Ramonzitooo/fintrack/releases/latest/download/fintrack-standalone.html) · 🔒 [Edição Vault (.html)](https://github.com/Ramonzitooo/fintrack/releases/latest/download/fintrack-legacy-vault.html) |
+| **[QR PRO](https://github.com/Ramonzitooo/GERADOR-DE-QR-CODE)** | Web App & PWA Offline (`HTML5` + `React 19`) | Gerador ISO/IEC 18004 (14 protocolos incl. PIX CRC16, vCard, Wi-Fi), Kits 1-clique, Studio de Cartões 90×50mm @ 300 DPI, Scanner Óptico e Lote via Web Worker | 🌐 [Abrir Online](https://ramonzitooo.github.io/GERADOR-DE-QR-CODE/) · ⬇️ [Studio Standalone](https://github.com/Ramonzitooo/GERADOR-DE-QR-CODE/releases/latest/download/qr-pro-studio-standalone.html) · 📦 [PWA (.zip)](https://github.com/Ramonzitooo/GERADOR-DE-QR-CODE/releases/latest/download/qr-pro-vanilla-pwa-v4.1.1.zip) |
+| **[FinTrack](https://github.com/Ramonzitooo/fintrack)** | App Financeiro (`React 19` + `TypeScript`) | Controle financeiro pessoal Zero-Knowledge: orçamento 50/30/20, Assistente de Bolso, Faturas de Cartão, Limites por Categoria, Bancos (% CDI), Caixinhas & FIRE, Contracheque CLT e PWA Offline | 🌐 [Abrir Online](https://ramonzitooo.github.io/fintrack/) · ⬇️ [App Standalone (.html)](https://github.com/Ramonzitooo/fintrack/releases/latest/download/fintrack-standalone.html) · 🔒 [Edição Vault (.html)](https://github.com/Ramonzitooo/fintrack/releases/latest/download/fintrack-legacy-vault.html) |
 
 ---
 
@@ -53,11 +53,11 @@ Aplicação 100% client-side com identidade Neo-Brutalista e duas versões (**Va
 - **`[03] SCANNER` · `[04] HISTÓRICO` · `[05] LOTE`**: leitura pela câmera com alto contraste, histórico local com Modo Incógnito e geração em lote via **Web Worker**.
 
 ### 4. 💰 [FinTrack — Controle Financeiro Pessoal & Patrimonial](https://github.com/Ramonzitooo/fintrack)
-App *Zero-Knowledge* que começa zerado (`R$ 0,00`) e guarda tudo localmente no seu dispositivo:
-- **Visão Geral & Orçamento 50/30/20**: Saldo Livre Real, Patrimônio Líquido, Cobertura de Reserva e teto da **Diária Segura**.
+App *Zero-Knowledge* que começa zerado (`R$ 0,00`) e guarda tudo localmente no seu dispositivo (com instalação **PWA Offline**):
+- **Visão Geral, Assistente de Bolso & Orçamento 50/30/20**: Saldo Livre Real, Patrimônio Líquido, teto da **Diária Segura**, Bolso Rápido (1-toque), avaliador *"Posso Comprar Isso Hoje?"* e Projeção de Fim de Mês.
 - **Bancos & Caixinhas CDI / FIRE**: juros compostos com desconto regressivo de IR, Pix interno, Reserva de Emergência e Bússola FIRE.
 - **Contracheque CLT & Anti-Impulso**: cálculo automático de **INSS e IRRF** + calculadora de **Horas de Vida** para compras.
-- **Cartões, Despesas & Dívidas**: melhor cartão pelo prazo corte/vencimento, Simulador À Vista vs. Parcelado + CDI, atalho `Ctrl + K` e backups `.json` / `.csv` (com opção de cofre criptografado **AES-GCM 256-bit**).
+- **Cartões (com Fatura Aberta/Fechada), Limites por Categoria & Dívidas**: vínculo de compras ao cartão e **"Pagar Fatura"** com desfazer, melhor cartão pelo prazo corte/vencimento, Simulador À Vista vs. Parcelado + CDI, atalho `Ctrl + K` e backups `.json` / `.csv` (ou cofre criptografado **AES-GCM 256-bit**).
 
 ---
 
